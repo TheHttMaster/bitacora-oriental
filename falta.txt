@@ -1,0 +1,147 @@
+nuevo, comision tecnica
+* no colocar pasajero si no persona, en el lado del cliente					✔
+* el nombre del icono de limpiar niños								✔
+* colocar una avisao, image, esquelo, en comentaroios cuando no hallan comentarios..}		✔
+* si es posible las imagenes de la bitacor							X
+* centrar * rif en el PDF 									✔
+* explicar en el manual lid del limite de las imágenes (recomendación)}				R
+* mucha separación entre las secciones del portal						✔
+* cargar la base de datos con tiempo para que tenga varios datos( bastante)			R	
+* añadir el editar reservacion en los admin							✔
+
+* mostrar lo que tiene la pagina y el sistema ( para la presentación), es decir lo que se puede hacer 
+
+* la semana que viene es la implantación
+
+
+
+
+viejo
+
+*que se envie los correos cuando se aceptan o rechazna las solicitudes o las reservaciones 		
+
+* las vistas de kevin inene js y css ahi mismo					
+
+* ingresar el número de teléfono en el PDF Rrif  dirección
+
+* actualizar el manual de usuario
+
+* revisar el añadir y editar reservación					
+	
+* probar todo el sistema	
+
+*que el editar actualeice la cantidad de la vacante del lado de los administadores
+*editar reservaciones aparece el sidebar en solicitud
+*si edito y antes habia pagado menos y subieron el viaje el precio se actualiza y 
+no se si sea el deber amenos que cambie la cantidad de personas que iran
+
+
+
+	
+
+
+
+* que los detalles y paquetes si guarden el salto de linea y lo muestren
+
+* revisar que el precio de las cosas si sea el que es en la base de datos
+
+* ver como hacer que no se repitan mis registros			 	FALTA  para los estatus 
+
+
+
+* pudiera hacer se que la bitacora se añada a biajes al madidos con estatus ya en c?
+
+
+
+recomendaciones para el futuro
+
+* local store para almacenar la información de los formularios
+
+* colocar skeleton, activar el logo mientras se enviar el correo
+
+* lo de los tramites para los pagos(recomendaciones)
+
+* limites de peso para las imágenes
+
+
+LISTO
+*acomodar el sipper									✔
+* añadir el bloqueo de flechas del detalles de reservacion				✔
+*que la validacion del register de edgar de menor de 18 sea igual a ala mia		✔	
+* enviar un mensaje si se rechaza o se acepta un comentario por correo			✔	
+* ingresar en ves de iniciar sección							✔
+* poner el nombre de la ruta y fecha en el añadir					✔
+* Volver a poner el el historial el manejo de errore					✔
+* Eliminar CONSOLOG Y VADUM de mis controladores					✔
+*que publicaciones y paquetes no detecten archivos distintos a imagens			✔
+* terminar el editar de reservaciones e integrarlo,  hacerle sus alertas propia		✔
+* Instalar el envío de correos en xamp en la computadora de geral			✔
+* poner ver contraseña en la vita recovery passwor					✔
+* cuando cambia la contraseña te redirige al panel de usuario				revisado
+*probar si se arrastan las imagenes desde fuara del sistema al input file		revisado   no se hace
+
+* que el comentarios de biatcora se vea como link						✔	
+* Que al añadir aparezca el precio de paquete del viaje y del precio por persona 		✔		revisar siempre la BD
+* Colocar el añadir reservaciones en la lista							✔
+* Poner un botón que te devuelva a dónde estabas en las vistas del portal,  
+		que te devuelva alas vistas del home						✔
+* que los link del sidebar enevz de cortarse se excriban para abajo				✔
+* acomodar el teléfono de las reservaciones							✔
+* hacer Titulo a la bitacora 									✔
+* que la cantidad de viajeros de la bitácora no sea un link					✔
+* si no hay bitaqcoras se muestre un esqueleto							✔
+* poner teléfono opcional en l reservaciones							✔
+* estilo mini de las alertas de confirmación no está las letras en blancos			✔
+* Acomodar el color de letras de las cajas de ver más en el portal 
+		cuando estoy en modo obcuro como administrador					✔
+* el estilo de comentario no está totalmente responcivo						✔
+* hacer que si no hay comentarios y no ha inciado ssecion no te deje ir a la vista bitacoras, 	✔
+		y salte una larta que no hay comentarios
+
+
+* Hacerla asistencia a usuarios en el añadir resservaciones				✔
+* Ponerle el svg de modo obscuro a la vista de añadir  reservaciones 			✔
+* Acomodar el header según la secciones del portal					✔
+* Que no salga el botón de PDF si está vacío y si no es administrador 			✔
+* Acomodar el menucito del header							✔
+* Acomodar el footer									✔
+* Probar que el enviar contraseña al usuario sirva					✔
+* Que las correcciones de la tutora estén hechas					✔
+* Ajustar La vista de la bitácoras							✔
+* Ajustar La de los comentario Y añadir comentarios					✔
+* Acomodar lo de los PDF								✔
+* services Heig 80vhLinea 336 de stilos del portal					✔
+* que el seleccionar los reportes allá un laberl arriba que diga que es obligatorio	✔
+* que los link de publicidad vallan a otra pestaña de navegacion			✔
+
+Con relación al portal web:	
+	 Ampliar los detalles en la sección de las publicaciones y de rutas.				✔
+	 Ordenar el menú en el orden de aparición de las diferentes secciones en la página.		✔
+	 Si no se ha iniciado sesión, para la solicitud de reserva, incluir iniciar sesión.		✔
+	 Revisar la ortografía.									✔
+
+En relación al sistema:
+	 Colocar el nombre del usuario al iniciar la sesión.						✔
+	 Colocar el tipo de moneda en los campos de valor o precios.					✔
+	 Cuando se añada un registro, volver al listado.						✔
+	 Validar que la fecha y hora en las ofertas de viaje, no se puedan colocar anterior al
+		momento de la de creación.								✔
+	 Colocar un ícono para exportar a PDF.								✔
+	 Verificar que el mensaje de todos los íconos coincida con la función programada, por 
+		ejemplo en el de retorno colocar deshacer y no limpiar, para cuando se está editando 	✔
+		el registro.
+	 Revisar el ver detalles de las publicaciones especiales.					✔
+	 Revisar la presentación de los reportes. Colocar en todos los reportes el membrete de 	✔
+		la institución. En el encabezado, logo y nombre de la institución, RIF, etc., así 
+		como la fecha de emitido el reporte. En el pie de página la dirección y teléfonos 
+		de contactos de la institución, así como el número de página y la cantidad de hojas. 
+		Todos los reportes deben presentar el título que los identifica según su contenido.
+	 Permitir generar reportes donde se escoja los campos que se deseen presentar, por 		✔
+		ejemplo: listar las rutas, con la oferta de viaje y cantidad de turistas, a modo de 
+		verificar a cuales destinos asisten más personas.
+	 Mantener siempre visible el logo de la institución en la ventana.				✔
+		En general:
+	 Revisar el tamaño de la fuente.								✔
+	 Incluir las ayudas para el buen uso de los formularios.					✔
+	 Unificar los íconos y los tonos de color de los botones. Verificar que exista contraste	✔
+	entre el fondo y las letras

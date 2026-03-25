@@ -1,0 +1,3 @@
+Reporte generado:
+
+<th>Viaje</th> <th>Fecha Salida</th> <th>Correo</th> <th>Teléfono</th> <th>Vacante</th> <th>Cantidad</th> <th>Monto(BS)</th><tr> <td>Vamos a el chorreron</td> <td>30/01/2025</td> <td>turista@gmail.com</td> <td>POR ASIGNAR</td> <td>20</td> <td>3</td> <td>1200</td> </tr><tr> <td>Vamos a el chorreron</td> <td>30/01/2025</td> <td>turista@gmail.com</td> <td>POR ASIGNAR</td> <td>20</td> <td>5</td> <td>3000</td> </tr><tr> <td>Vamos a kokoland</td> <td>25/01/2025</td> <td>edgar@gmail.com</td> <td>POR ASIGNAR</td> <td>18</td> <td>1</td> <td>600</td> </tr><tr> <td>Vamos a kokoland</td> <td>25/01/2025</td> <td>turista@gmail.com</td> <td>POR ASIGNAR</td> <td>18</td> <td>2</td> <td>1200</td> </tr>
